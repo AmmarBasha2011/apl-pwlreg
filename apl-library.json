@@ -1,20 +1,20 @@
 {
-  "name": "pwlreg",
-  "package": "pwlreg",
-  "version": "1.0.0",
-  "title": "مكتبة pwlreg — مكتبة pwlreg للغة APL للغة APL",
-  "description": "مكتبة pwlreg للغة APL. كلمات عربية للغة APL تلف حزمة pwlreg.",
-  "entry": "pwlreg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pwlreg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pwlreg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pwlreg"
+ "name": "pwlreg",
+ "package": "pwlreg",
+ "version": "1.0.0",
+ "title": "مكتبة pwlreg للغة APL",
+ "description": "مكتبة pwlreg للغة APL. كلمات عربية للغة APL تلف حزمة pwlreg.",
+ "entry": "pwlreg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pwlreg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pwlreg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pwlreg"
 }
